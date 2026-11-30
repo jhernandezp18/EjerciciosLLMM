@@ -43,7 +43,33 @@
             padding: 5px;
         }
 
+        /*li:not(:first-child):not(:last-child) {
+            background-color: red;
+        } */
+
+        #caja p:not(:first-child):not(:last-child){
+            background-color: gold;
+        }
+
         div:nth-child(2) h2{
+            color: red;
+        }
+
+        a:link {
+            color: brown; text-decoration: none;
+        }
+
+        a:visited{
+            color: violet;
+            text-decoration: underline;
+        }
+
+        a:hover{
+            background-color: greenyellow;
+            font-size: 30px;
+        }
+
+        /*div:nth-child(2) h2{
             background-color: aqua;
         }
 
