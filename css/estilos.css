@@ -7,17 +7,55 @@ td {
 }
 
 p {
-    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    /*font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
     font-size: 20px;
     font-weight: bold;
-    font-style: italic;
+    font-style: italic;*/
     font: bold 20px;
+    font-style :italic;
+
+}
+
+/*#cajapadre {
+    border: 2px solid red;
+    width: 600px;
+    height: 600px;
+    padding: auto;
+}*/
+
+.caja1 {
+    background-color:rgba(226, 221, 221, 0.568);
+    background-image: 
+    url(https://mariaeugeniamanrique.wordpress.com/wp-content/uploads/2014/09/natural-6.jpg);
+    background-size: 520px;
+    background-repeat: repeat-y;
+    width: 400px;
+    height: 400px;
+    padding: 20px;
+    border: 13px solid #c3c9bf;  /*solid, outset*/
+    border-radius: 60px 90px 20px 40px;
+    margin: auto;
+    overflow: auto;
+    color: white;
+    
 }
 
 h2,h3 {
-    color:maroon
+    color:rgba(0, 0, 0);
 }
 
+#noticias h2{
+    color: black;
+    text-align: center;
+    letter-spacing: 10px;
+    background-color: rgba(137, 43, 226, 0.568);
+}
+
+#separacionpalabras {
+    word-spacing: 10px;
+    line-height: 55px;
+    text-decoration: none;
+}
 
 #morado {
     background-color: rgb(219, 176, 219);
@@ -56,3 +94,17 @@ h2,h3 {
 
 }
 
+.sombras{
+    margin: 50px;
+    width: 300px;
+    height: 150px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    border: 2px solid rgb(204, 71, 94);
+    border-radius: 30px;
+    box-shadow: mistyrose 10px 5px 5px;
+}
