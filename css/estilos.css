@@ -1,110 +1,41 @@
-#tabla,
-th,
-td {
-    border: 1px solid black;
-    text-align: center;
-
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #333333;
 }
 
-p {
-    /*font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
-    font-size: 20px;
+h1, h2 {
+    color: blue;
+}
+
+header {
+    text-align: center;
+}
+
+main p{
+    line-height: 1.5;
+}
+
+h3 + p{
+    font-style: italic;
+}
+
+.noticia h3{
+    color: red;
+}
+
+#como-llegar{
+    text-align: center;
+}
+
+#tabla caption{
     font-weight: bold;
-    font-style: italic;*/
-    font: bold 20px;
-    font-style :italic;
-
+    color: #01017F;
 }
 
-/*#cajapadre {
-    border: 2px solid red;
-    width: 600px;
-    height: 600px;
-    padding: auto;
-}*/
-
-.caja1 {
-    background-color:rgba(226, 221, 221, 0.568);
-    background-image: 
-    url(https://mariaeugeniamanrique.wordpress.com/wp-content/uploads/2014/09/natural-6.jpg);
-    background-size: 520px;
-    background-repeat: repeat-y;
-    width: 400px;
-    height: 400px;
-    padding: 20px;
-    border: 13px solid #c3c9bf;  /*solid, outset*/
-    border-radius: 60px 90px 20px 40px;
-    margin: auto;
-    overflow: auto;
-    color: white;
-    
+a[href^="https"]{
+    font-weight: bold;
 }
 
-h2,h3 {
-    color:rgba(0, 0, 0);
-}
-
-#noticias h2{
-    color: black;
-    text-align: center;
-    letter-spacing: 10px;
-    background-color: rgba(137, 43, 226, 0.568);
-}
-
-#separacionpalabras {
-    word-spacing: 10px;
-    line-height: 55px;
-    text-decoration: none;
-}
-
-#morado {
-    background-color: rgb(219, 176, 219);
-    border: 1px solid black;
-}
-
-#rosa {
-    background-color: rgb(247, 221, 238)
-}
-
-#verde {
-    background-color: rgb(127, 243, 127)
-}
-
-#titulotabla {
-    background-color: beige;
-}
-
-#rojo {
-    background-color: red;
-
-}
-
-#azul {
-    background-color: blue;
-
-}
-
-#blanco {
-    background-color: white;
-
-}
-
-#amarillo {
-    background-color: yellow;
-
-}
-
-.sombras{
-    margin: 50px;
-    width: 300px;
-    height: 150px;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    text-align: center;
-
-    border: 2px solid rgb(204, 71, 94);
-    border-radius: 30px;
-    box-shadow: mistyrose 10px 5px 5px;
+a[title]{
+    font-style: italic;
 }
